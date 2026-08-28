@@ -3,7 +3,7 @@
 ### 🚀 Live Demo (No installation required!)
 You don't need to install anything to try this out. Just click the link below to open the Web UI right in your browser!
 
-👉 **[Try the Live Demo Here](https://raw.githack.com/bajpaiaviral828-cmyk/copywriting-tone-transformer/main/demo.html?v=2)**
+👉 **[Try the Live Demo Here](https://raw.githack.com/AniketSinghSoul/Aniket-Singh-Task-2/main/demo.html?v=2)**
 
 This is a Python project I built to learn more about Prompt Engineering and the Gemini API. 
 
